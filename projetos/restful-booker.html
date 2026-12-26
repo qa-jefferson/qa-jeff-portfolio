@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restful Booker em Java, projeto de Jefferson Borges</title>
+<meta name="description" content="Testes de API com Java, REST Assured e JUnit: 49 testes de regressão e 11 bugs automatizados.">
+<meta property="og:title" content="Restful Booker em Java, projeto de Jefferson Borges">
+<meta property="og:description" content="Testes de API com Java, REST Assured e JUnit: 49 testes de regressão e 11 bugs automatizados.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://qa-jefferson.github.io/qa-jeff-portfolio/projetos/restful-booker.html">
+<meta property="og:image" content="https://qa-jefferson.github.io/qa-jeff-portfolio/assets/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jefferson Borges, Quality Engineer. Qualidade é construída. Não apenas testada.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2A2C">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="bugbank.css">
+<script src="bugbank.js" defer></script>
+<script src="../script.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="../index.html" aria-label="Jefferson Borges, início">
+    <svg aria-hidden="true" viewBox="-4.4 -142.8 209.4 182.8"><path d="M-4.4 40V18.4H8.76Q14.4 18.4 14.4 12.4V-99.2H39.6V17.6Q39.6 27.8 33.6 33.9Q27.6 40 17.6 40ZM27-110.8Q20.2-110.8 15.5-115.2Q10.8-119.6 10.8-126.8Q10.8-134 15.5-138.4Q20.2-142.8 27-142.8Q34-142.8 38.6-138.4Q43.2-134 43.2-126.8Q43.2-119.6 38.6-115.2Q34-110.8 27-110.8ZM118.2 2.8Q104.8 2.8 97.6-1.8Q90.4-6.4 87-12H83.4V0H58.6V-140H83.8V-87.8H87.4Q89.6-91.4 93.3-94.6Q97-97.8 103.1-99.9Q109.2-102 118.2-102Q130.2-102 140.4-96.1Q150.6-90.2 156.8-78.8Q163-67.4 163-51.2V-48Q163-31.8 156.8-20.4Q150.6-9 140.4-3.1Q130.2 2.8 118.2 2.8ZM110.6-19.2Q122.2-19.2 130-26.7Q137.8-34.2 137.8-48.6V-50.6Q137.8-65 130.1-72.5Q122.4-80 110.6-80Q99-80 91.2-72.5Q83.4-65 83.4-50.6V-48.6Q83.4-34.2 91.2-26.7Q99-19.2 110.6-19.2Z" fill="currentColor"/><circle cx="188" cy="-17" r="17" fill="#FF7A1A"/></svg>
+  </a>
+  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="../index.html">Início</a>
+    <a href="../index.html#sobre">Sobre mim</a>
+    <a href="../index.html#experiencia">Experiência</a>
+    <a href="../index.html#tecnologias">Tecnologias</a>
+    <a href="../index.html#projetos" aria-current="true">Projetos</a>
+    <a href="../index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="caso">
+  <p class="projeto-nome">Restful Booker em Java</p>
+  <h1 class="titulo-longo">A regressão passa. Os 11 bugs continuam à vista.</h1>
+  <div class="caso-corpo">
+    <p>A <a href="https://restful-booker.herokuapp.com/">Restful Booker</a> é uma API de reservas de hotel, criada para praticar testes. Separei a automação em duas suítes. A regressão tem 49 testes que devem sempre passar. A outra descreve o comportamento correto de 11 bugs, então falha enquanto eles existirem.</p>
+    <p class="nota">Java · REST Assured · JUnit · Allure · GitHub Actions</p>
+    <p class="nota">Execução de 26 de dezembro de 2026, com o mesmo resultado no site público e em uma cópia local no Docker.</p>
+    <a class="botao escuro ver-codigo" href="https://github.com/qa-jefferson/restful-booker-java" target="_blank" rel="noopener"><img src="../assets/icones/github.svg" width="24" height="24" alt="">Ver o código no GitHub</a>
+  </div>
+  <dl class="placar">
+    <div><dt>testes de regressão</dt><dd>49</dd></div>
+    <div><dt>bugs</dt><dd>11</dd></div>
+  </dl>
+</section>
+
+<section class="mapa" id="mapa">
+  <div class="mapa-guia">
+    <h2>Os 11 bugs</h2>
+    <p>Escolha um ponto para ver o pedido, a resposta da API e o que era esperado. Quanto maior o ponto, maior a severidade.</p>
+    <form class="pontos" aria-label="Bugs por área" hidden>
+      <fieldset>
+        <legend>Alteração e exclusão</legend>
+        <label class="bloqueadora"><input type="radio" name="bug" value="bug-11" checked><i></i><span>BUG-11</span></label>
+        <label class="baixa"><input type="radio" name="bug" value="bug-10"><i></i><span>BUG-10</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Criação</legend>
+        <label class="media"><input type="radio" name="bug" value="bug-02"><i></i><span>BUG-02</span></label>
+        <label class="critica"><input type="radio" name="bug" value="bug-03"><i></i><span>BUG-03</span></label>
+        <label class="critica"><input type="radio" name="bug" value="bug-04"><i></i><span>BUG-04</span></label>
+        <label class="critica"><input type="radio" name="bug" value="bug-05"><i></i><span>BUG-05</span></label>
+        <label class="critica"><input type="radio" name="bug" value="bug-06"><i></i><span>BUG-06</span></label>
+        <label class="critica"><input type="radio" name="bug" value="bug-07"><i></i><span>BUG-07</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Consulta</legend>
+        <label class="media"><input type="radio" name="bug" value="bug-08"><i></i><span>BUG-08</span></label>
+        <label class="media"><input type="radio" name="bug" value="bug-09"><i></i><span>BUG-09</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Login</legend>
+        <label class="critica"><input type="radio" name="bug" value="bug-01"><i></i><span>BUG-01</span></label>
+      </fieldset>
+    </form>
+  </div>
+
+  <div class="fichas" aria-live="polite">
+    <article id="bug-11">
+      <pre class="troca" tabindex="0"><code>PATCH /booking/54
+{ "bookingid": 939513845 }
+<b>405 Method Not Allowed</b>
+
+GET /booking/54
+<b>404 Not Found</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-11, severidade bloqueadora</p>
+        <h3>Dá para trocar o ID de uma reserva</h3>
+        <dl><div><dt>Esperado</dt><dd>A reserva 54 continua no mesmo endereço</dd></div><div><dt>Obtido</dt><dd>A reserva passou a responder pelo ID 939513845, e o endereço 54 deixou de existir.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-10">
+      <pre class="troca" tabindex="0"><code>DELETE /booking/999999999
+
+<b>405 Method Not Allowed</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-10, severidade baixa</p>
+        <h3>Excluir o que não existe dá o erro errado</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 404, porque a reserva não existe</dd></div><div><dt>Obtido</dt><dd>Status 405, que significa que a operação não é permitida.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-02">
+      <pre class="troca" tabindex="0"><code>POST /booking
+(sem o campo "firstname")
+
+<b>500 Internal Server Error</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-02, severidade média</p>
+        <h3>Falta de campo obrigatório derruba a API</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 400, avisando que o pedido está incompleto</dd></div><div><dt>Obtido</dt><dd>Status 500, como se o servidor tivesse quebrado. Acontece com cada um dos cinco campos obrigatórios.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-03">
+      <pre class="troca" tabindex="0"><code>POST /booking
+{ "totalprice": "abc" }
+
+<b>200 OK
+{ "totalprice": null }</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-03, severidade crítica</p>
+        <h3>Preço em texto é aceito</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 400 e nenhuma reserva criada</dd></div><div><dt>Obtido</dt><dd>Reserva criada sem preço nenhum.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-04">
+      <pre class="troca" tabindex="0"><code>POST /booking
+{ "totalprice": -1 }
+
+<b>200 OK
+{ "totalprice": -1 }</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-04, severidade crítica</p>
+        <h3>Preço negativo é aceito</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 400 e nenhuma reserva criada</dd></div><div><dt>Obtido</dt><dd>Reserva criada com o preço de -1.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-05">
+      <pre class="troca" tabindex="0"><code>POST /booking
+{ "totalprice": 150.75 }
+
+<b>200 OK
+{ "totalprice": 150 }</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-05, severidade crítica</p>
+        <h3>Os centavos do preço somem</h3>
+        <dl><div><dt>Esperado</dt><dd>Preço gravado como 150.75</dd></div><div><dt>Obtido</dt><dd>Preço gravado como 150, sem nenhum aviso.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-06">
+      <pre class="troca" tabindex="0"><code>POST /booking
+{ "depositpaid": "false" }
+
+<b>200 OK
+{ "depositpaid": true }</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-06, severidade crítica</p>
+        <h3>Depósito não pago vira pago</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 400, porque o campo só aceita verdadeiro ou falso</dd></div><div><dt>Obtido</dt><dd>Reserva marcada como paga. A API trata qualquer texto como verdadeiro.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-07">
+      <pre class="troca" tabindex="0"><code>POST /booking
+{ "checkin": "2027-03-15",
+  "checkout": "2027-03-10" }
+
+<b>200 OK</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-07, severidade crítica</p>
+        <h3>A saída pode vir antes da entrada</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 400 e nenhuma reserva criada</dd></div><div><dt>Obtido</dt><dd>Reserva criada com a saída cinco dias antes da entrada.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-08">
+      <pre class="troca" tabindex="0"><code>GET /booking?checkin=2027-03-24
+(existe uma reserva nesse dia)
+
+<b>200 OK
+[]</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-08, severidade média</p>
+        <h3>O filtro ignora a própria data</h3>
+        <dl><div><dt>Esperado</dt><dd>A reserva que começa em 24 de março. A documentação promete datas maiores ou iguais.</dd></div><div><dt>Obtido</dt><dd>Lista vazia. O filtro só traz as datas seguintes.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-09">
+      <pre class="troca" tabindex="0"><code>GET /booking?checkin=abc
+
+<b>500 Internal Server Error</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-09, severidade média</p>
+        <h3>Data inválida no filtro derruba a API</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 400, avisando que a data é inválida</dd></div><div><dt>Obtido</dt><dd>Status 500, como se o servidor tivesse quebrado.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-01">
+      <pre class="troca" tabindex="0"><code>POST /auth
+{ "username": "admin",
+  "password": "errada" }
+
+<b>200 OK
+{ "reason": "Bad credentials" }</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">BUG-01, severidade crítica</p>
+        <h3>Senha errada responde sucesso</h3>
+        <dl><div><dt>Esperado</dt><dd>Status 401</dd></div><div><dt>Obtido</dt><dd>Status 200. Quem confere só o status acha que o login funcionou.</dd></div></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="rota" aria-labelledby="rota-titulo">
+  <h2 id="rota-titulo">A API recusou, mas fez</h2>
+  <p class="rota-intro">No BUG-11, a resposta diz que a operação não é permitida. Quem confere só o status acredita. A consulta seguinte mostra outra coisa.</p>
+  <div class="passos">
+  <ol>
+    <li><h3>A reserva existe</h3><p>Ela foi criada e tem um endereço.</p><dl><div><dt>ID 54</dt><dd>200</dd></div></dl></li>
+    <li><h3>Um PATCH envia outro ID</h3><p>A API responde 405, como se tivesse recusado.</p><dl><div><dt>Resposta</dt><dd>405</dd></div></dl></li>
+    <li class="risco"><h3>A reserva mudou de lugar</h3><p>Quem guardou o número antigo não encontra mais nada.</p><dl><div><dt>ID 54</dt><dd>404</dd></div><div><dt>ID 939513845</dt><dd>200</dd></div></dl></li>
+  </ol>
+  <div class="traco" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="codigo" aria-labelledby="codigo-titulo">
+  <div class="codigo-texto">
+    <h2 id="codigo-titulo">Uma tabela para testar quem pode o quê</h2>
+    <p>Cada linha combina uma operação com uma credencial. São 15 combinações em dois testes. Quando o acesso é negado, o teste também confere se a reserva continua igual.</p>
+  </div>
+  <figure>
+    <figcaption>Trecho de AutorizacaoTest.java</figcaption>
+    <pre tabindex="0"><code>@ParameterizedTest(name = "{0} com credencial {1} responde {2}")
+@CsvSource({
+  "PUT,    NENHUMA,        403",
+  "PUT,    TOKEN_INVALIDO, 403",
+  "PUT,    SENHA_ERRADA,   403",
+  // e o mesmo para PATCH e DELETE
+})
+void semCredencialValidaNadaMuda(
+    Operacao operacao, Credencial credencial, int status) {
+  CreatedBooking reserva = reservas.criar();
+
+  executar(operacao, reserva, credencial).then().statusCode(status);
+
+  Booking depois = bookings.consultar(reserva.bookingid())
+      .then().statusCode(200).extract().as(Booking.class);
+  assertThat(depois).isEqualTo(reserva.booking());
+}</code></pre>
+  </figure>
+  <figure class="saida">
+    <figcaption>O que o Maven respondeu</figcaption>
+    <pre tabindex="0"><code>Tests run: 15, Failures: 0, Errors: 0, Skipped: 0 -- in Autorização</code></pre>
+  </figure>
+</section>
+
+<section class="decisoes" aria-labelledby="decisoes-titulo">
+  <h2 id="decisoes-titulo">Decisões para testar uma API que é de todo mundo</h2>
+  <dl>
+    <div><dt>Cada teste cria a própria reserva</dt><dd>O site público é usado por outras pessoas ao mesmo tempo. Nenhum teste depende de um ID fixo nem do que outro teste deixou.</dd></div>
+    <div><dt>Conferir antes de apagar</dt><dd>A API reinicia de tempos em tempos, e um ID pode virar a reserva de outra pessoa. A limpeza só apaga se o sobrenome, que é único, ainda for o mesmo.</dd></div>
+    <div><dt>Fora do ar não é bug</dt><dd>Antes do primeiro teste, a suíte espera a API responder. Se ela não responde, a mensagem diz que o problema é o ambiente e mostra como rodar no Docker.</dd></div>
+  </dl>
+</section>
+
+<section class="limites" aria-labelledby="limites-titulo">
+  <h2 id="limites-titulo">O que esta suíte ainda não prova</h2>
+  <ul>
+    <li><strong>Ela não mede desempenho.</strong> Teste de carga em um site público e compartilhado não seria correto.</li>
+    <li><strong>Ela cobre só JSON.</strong> A API também aceita XML e formulário, e esses formatos ainda não foram testados.</li>
+    <li><strong>Parte do esperado é interpretação.</strong> A documentação não diz como a API deveria tratar dados inválidos. Nesses casos, segui o significado dos status HTTP.</li>
+  </ul>
+</section>
+
+<section class="saida-projeto">
+  <a class="botao" href="../index.html#projetos">Voltar aos projetos</a>
+  <a class="botao vazado" href="../index.html#contato">Falar comigo</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p>Jefferson Borges, Quality Engineer</p>
+  <p>A Restful Booker é um projeto de terceiros, usado aqui como aplicação de teste.</p>
+</footer>
+</body>
+</html>

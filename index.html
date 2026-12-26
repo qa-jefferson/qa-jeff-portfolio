@@ -279,6 +279,26 @@
   </article>
   <article class="projeto">
     <figure class="projeto-tela projeto-codigo">
+      <pre tabindex="0"><code>PATCH /booking/54
+{ "bookingid": 939513845 }
+<b>405 Method Not Allowed</b>
+
+GET /booking/54
+<b>404 Not Found</b>
+
+GET /booking/939513845
+<b>200 OK</b></code></pre>
+      <figcaption>A API diz que recusou, mas troca o ID da reserva</figcaption>
+    </figure>
+    <div class="projeto-texto">
+      <h3>Restful Booker em Java</h3>
+      <p>Automatizei os testes de uma API de reservas. São 49 testes de regressão, que rodam a cada envio de código, e 11 bugs documentados. O mais grave deixa trocar o ID de uma reserva.</p>
+      <p class="feito-com">Java · REST Assured · JUnit</p>
+      <a class="botao escuro" href="projetos/restful-booker.html" aria-label="Ver projeto Restful Booker em Java">Ver projeto</a>
+    </div>
+  </article>
+  <article class="projeto">
+    <figure class="projeto-tela projeto-codigo">
       <pre tabindex="0"><code>- <b>setAirplaneMode</b>: enabled
 - <b>runFlow</b>: nova-vistoria.yaml
 - <b>killApp</b>
