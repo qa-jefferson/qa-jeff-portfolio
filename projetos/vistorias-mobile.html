@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automação mobile para aplicativo de vistorias, por Jefferson Borges</title>
+<meta name="description" content="Consultoria em QA: estratégia baseada em riscos e automação E2E mobile com Maestro para um aplicativo de vistorias.">
+<meta property="og:title" content="Automação mobile para aplicativo de vistorias, por Jefferson Borges">
+<meta property="og:description" content="Consultoria em QA: estratégia baseada em riscos e automação E2E mobile com Maestro para um aplicativo de vistorias.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0F2A2C">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="bugbank.css">
+<script src="../script.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="../index.html" aria-label="Jefferson Borges, início">
+    <svg aria-hidden="true" viewBox="-4.4 -142.8 209.4 182.8"><path d="M-4.4 40V18.4H8.76Q14.4 18.4 14.4 12.4V-99.2H39.6V17.6Q39.6 27.8 33.6 33.9Q27.6 40 17.6 40ZM27-110.8Q20.2-110.8 15.5-115.2Q10.8-119.6 10.8-126.8Q10.8-134 15.5-138.4Q20.2-142.8 27-142.8Q34-142.8 38.6-138.4Q43.2-134 43.2-126.8Q43.2-119.6 38.6-115.2Q34-110.8 27-110.8ZM118.2 2.8Q104.8 2.8 97.6-1.8Q90.4-6.4 87-12H83.4V0H58.6V-140H83.8V-87.8H87.4Q89.6-91.4 93.3-94.6Q97-97.8 103.1-99.9Q109.2-102 118.2-102Q130.2-102 140.4-96.1Q150.6-90.2 156.8-78.8Q163-67.4 163-51.2V-48Q163-31.8 156.8-20.4Q150.6-9 140.4-3.1Q130.2 2.8 118.2 2.8ZM110.6-19.2Q122.2-19.2 130-26.7Q137.8-34.2 137.8-48.6V-50.6Q137.8-65 130.1-72.5Q122.4-80 110.6-80Q99-80 91.2-72.5Q83.4-65 83.4-50.6V-48.6Q83.4-34.2 91.2-26.7Q99-19.2 110.6-19.2Z" fill="currentColor"/><circle cx="188" cy="-17" r="17" fill="#FF7A1A"/></svg>
+  </a>
+  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="../index.html">Início</a>
+    <a href="../index.html#sobre">Sobre mim</a>
+    <a href="../index.html#experiencia">Experiência</a>
+    <a href="../index.html#tecnologias">Tecnologias</a>
+    <a href="../index.html#projetos" aria-current="true">Projetos</a>
+    <a href="../index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="caso">
+  <p class="projeto-nome">Consultoria em QA</p>
+  <h1 class="titulo-longo">Automação de Testes Mobile para Aplicativo de Vistorias</h1>
+  <div class="caso-corpo">
+    <p>Uma empresa de tecnologia precisava automatizar os testes do seu aplicativo de vistorias. Atuei como consultor independente, do mapeamento da aplicação até a suíte E2E e a documentação.</p>
+    <p class="nota">Maestro · Testes E2E mobile · Testes baseados em risco</p>
+    <p class="nota">O aplicativo testado foi desenvolvido em Flutter.</p>
+  </div>
+</section>
+
+<section class="decisoes" aria-labelledby="desafio-titulo">
+  <h2 id="desafio-titulo">O desafio</h2>
+  <dl>
+    <div><dt>O registro não pode se perder</dt><dd>Uma vistoria reúne dados e evidências. Os testes precisavam considerar o que fica salvo no aparelho e como isso é recuperado.</dd></div>
+    <div><dt>Nem sempre há conexão</dt><dd>O aplicativo também opera offline. Era preciso olhar para o uso sem rede e para a sincronização.</dd></div>
+    <div><dt>A automação precisa durar</dt><dd>Uma suíte só ajuda se o time conseguir manter e ampliar. Organização e documentação contavam tanto quanto os testes.</dd></div>
+  </dl>
+</section>
+
+<section class="rota" aria-labelledby="rota-titulo">
+  <h2 id="rota-titulo">Primeiro o risco, depois o teste</h2>
+  <p class="rota-intro">Automatizar tudo de uma vez custa caro e protege pouco. A abordagem partiu do que mais afetaria o negócio.</p>
+  <div class="passos">
+  <ol>
+    <li><h3>Mapear e priorizar</h3><p>Mapeamento funcional e técnico da aplicação, com análise dos riscos de cada fluxo.</p></li>
+    <li><h3>Definir a estratégia</h3><p>Cobertura baseada em riscos, começando pelos fluxos críticos para o negócio.</p></li>
+    <li><h3>Estruturar e automatizar</h3><p>Suíte em Maestro com padrões definidos e componentes reutilizáveis.</p></li>
+  </ol>
+  <div class="traco" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="codigo" aria-labelledby="codigo-titulo">
+  <div class="codigo-texto">
+    <h2 id="codigo-titulo">Como se testa uma vistoria sem internet</h2>
+    <p>O teste preenche a vistoria sem rede, encerra o aplicativo e confere se o rascunho continua lá. Depois devolve a conexão e espera a sincronização.</p>
+    <p class="nota">Exemplo ilustrativo, escrito para este portfólio. Não é código do projeto.</p>
+  </div>
+  <figure>
+    <figcaption>Fluxo de exemplo em Maestro</figcaption>
+    <pre tabindex="0"><code>appId: com.exemplo.vistorias
+---
+- runFlow: comuns/entrar.yaml
+- setAirplaneMode: enabled
+- runFlow: comuns/nova-vistoria.yaml
+
+# O rascunho continua salvo
+- killApp
+- launchApp
+- assertVisible: "Rascunho salvo"
+
+# A rede volta e tudo é enviado
+- setAirplaneMode: disabled
+- extendedWaitUntil:
+    visible: "Sincronizada"
+    timeout: 30000</code></pre>
+  </figure>
+</section>
+
+<section class="limites" aria-labelledby="trabalho-titulo">
+  <h2 id="trabalho-titulo">O que o trabalho incluiu</h2>
+  <ul>
+    <li><strong>Jornadas críticas automatizadas.</strong> Fluxos do usuário testados de ponta a ponta no aplicativo.</li>
+    <li><strong>Cenários além do caminho feliz.</strong> Persistência local, operação offline, recuperação de dados, evidências e sincronização.</li>
+    <li><strong>Base para continuar.</strong> Documentação técnica e recomendações para a evolução da automação.</li>
+  </ul>
+</section>
+
+<section class="saida-projeto">
+  <a class="botao" href="../index.html#projetos">Voltar aos projetos</a>
+  <a class="botao vazado" href="../index.html#contato">Falar comigo</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p>Jefferson Borges, Quality Engineer</p>
+  <p>O nome da empresa e os detalhes do projeto são confidenciais.</p>
+</footer>
+</body>
+</html>

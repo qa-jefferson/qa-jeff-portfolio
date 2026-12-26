@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BugBank E2E, projeto de Jefferson Borges</title>
+<meta name="description" content="10 bugs encontrados em um banco fictício e automatizados com Playwright e TypeScript.">
+<meta property="og:title" content="BugBank E2E, projeto de Jefferson Borges">
+<meta property="og:description" content="10 bugs encontrados em um banco fictício e automatizados com Playwright e TypeScript.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0F2A2C">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="bugbank.css">
+<script src="bugbank.js" defer></script>
+<script src="../script.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="../index.html" aria-label="Jefferson Borges, início">
+    <svg aria-hidden="true" viewBox="-4.4 -142.8 209.4 182.8"><path d="M-4.4 40V18.4H8.76Q14.4 18.4 14.4 12.4V-99.2H39.6V17.6Q39.6 27.8 33.6 33.9Q27.6 40 17.6 40ZM27-110.8Q20.2-110.8 15.5-115.2Q10.8-119.6 10.8-126.8Q10.8-134 15.5-138.4Q20.2-142.8 27-142.8Q34-142.8 38.6-138.4Q43.2-134 43.2-126.8Q43.2-119.6 38.6-115.2Q34-110.8 27-110.8ZM118.2 2.8Q104.8 2.8 97.6-1.8Q90.4-6.4 87-12H83.4V0H58.6V-140H83.8V-87.8H87.4Q89.6-91.4 93.3-94.6Q97-97.8 103.1-99.9Q109.2-102 118.2-102Q130.2-102 140.4-96.1Q150.6-90.2 156.8-78.8Q163-67.4 163-51.2V-48Q163-31.8 156.8-20.4Q150.6-9 140.4-3.1Q130.2 2.8 118.2 2.8ZM110.6-19.2Q122.2-19.2 130-26.7Q137.8-34.2 137.8-48.6V-50.6Q137.8-65 130.1-72.5Q122.4-80 110.6-80Q99-80 91.2-72.5Q83.4-65 83.4-50.6V-48.6Q83.4-34.2 91.2-26.7Q99-19.2 110.6-19.2Z" fill="currentColor"/><circle cx="188" cy="-17" r="17" fill="#FF7A1A"/></svg>
+  </a>
+  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="../index.html">Início</a>
+    <a href="../index.html#sobre">Sobre mim</a>
+    <a href="../index.html#experiencia">Experiência</a>
+    <a href="../index.html#tecnologias">Tecnologias</a>
+    <a href="../index.html#projetos" aria-current="true">Projetos</a>
+    <a href="../index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="caso">
+  <p class="projeto-nome">BugBank E2E</p>
+  <h1>10 testes. 10 falhas. É o resultado certo.</h1>
+  <div class="caso-corpo">
+    <p>O <a href="https://bugbank.netlify.app/">BugBank</a> é um banco fictício, criado para praticar testes. Explorei a aplicação, encontrei 10 bugs e escrevi um teste para cada um. O teste descreve o comportamento correto, então falha enquanto o bug existir.</p>
+    <p class="nota">Playwright · TypeScript</p>
+    <p class="nota">Execução de 25 de dezembro de 2026, em Chromium, com duração de 92 segundos.</p>
+  </div>
+  <dl class="placar">
+    <div><dt>críticos</dt><dd>5</dd></div>
+    <div><dt>altos</dt><dd>3</dd></div>
+    <div><dt>médios</dt><dd>2</dd></div>
+  </dl>
+</section>
+
+<section class="mapa" id="mapa">
+  <div class="mapa-guia">
+    <h2>Os 10 bugs</h2>
+    <p>Escolha um ponto para ver o que era esperado e o que aconteceu. Quanto maior o ponto, maior a severidade.</p>
+    <form class="pontos" aria-label="Bugs por área" hidden>
+      <fieldset>
+        <legend>Transferência</legend>
+        <label class="critica"><input type="radio" name="bug" value="bug-02" checked><i></i><span>BUG-02</span></label>
+        <label class="critica"><input type="radio" name="bug" value="bug-05"><i></i><span>BUG-05</span></label>
+        <label class="media"><input type="radio" name="bug" value="bug-09"><i></i><span>BUG-09</span></label>
+        <label class="media"><input type="radio" name="bug" value="bug-10"><i></i><span>BUG-10</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Sessão</legend>
+        <label class="critica"><input type="radio" name="bug" value="bug-01"><i></i><span>BUG-01</span></label>
+        <label class="critica"><input type="radio" name="bug" value="bug-03"><i></i><span>BUG-03</span></label>
+        <label class="alta"><input type="radio" name="bug" value="bug-08"><i></i><span>BUG-08</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Cadastro</legend>
+        <label class="critica"><input type="radio" name="bug" value="bug-04"><i></i><span>BUG-04</span></label>
+        <label class="alta"><input type="radio" name="bug" value="bug-06"><i></i><span>BUG-06</span></label>
+        <label class="alta"><input type="radio" name="bug" value="bug-07"><i></i><span>BUG-07</span></label>
+      </fieldset>
+    </form>
+  </div>
+
+  <div class="fichas" aria-live="polite">
+    <article id="bug-02">
+      <img src="../assets/bug-02.webp" width="810" height="620" loading="lazy" alt="Mensagem de sucesso sobre o formulário com conta e dígito vazios.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-02, severidade crítica</p>
+        <h3>Transferência sem conta de destino é aceita</h3>
+        <dl><div><dt>Esperado</dt><dd>“Conta inválida ou inexistente” e saldos intactos</dd></div><div><dt>Obtido</dt><dd>“Transferencia realizada com sucesso”. A conta A caiu de R$ 1.000 para R$ 990 e a conta B não recebeu nada.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-05">
+      <img src="../assets/bug-05.webp" width="810" height="620" loading="lazy" alt="Mensagem de sucesso depois do envio para um número parcial de conta.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-05, severidade crítica</p>
+        <h3>Número parcial de conta leva o dinheiro para outra pessoa</h3>
+        <dl><div><dt>Esperado</dt><dd>“Conta inválida ou inexistente” ao enviar para 07-0</dd></div><div><dt>Obtido</dt><dd>R$ 50 caíram na conta 307-0, porque a aplicação procura o destino por trecho.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-09">
+      <img src="../assets/bug-09.webp" width="810" height="620" loading="lazy" alt="Mensagem Você não tem saldo suficiente para essa transação.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-09, severidade média</p>
+        <h3>O saldo exibido não pode ser usado por inteiro</h3>
+        <dl><div><dt>Esperado</dt><dd>Transferir os R$ 99,90 que aparecem na tela</dd></div><div><dt>Obtido</dt><dd>“Você não tem saldo suficiente”. Por erro de ponto flutuante, o valor interno era 99.89999999999998.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-10">
+      <img src="../assets/bug-10.webp" width="810" height="620" loading="lazy" alt="Mensagem de sucesso depois do envio de uma fração de centavo.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-10, severidade média</p>
+        <h3>Fração de centavo é aceita</h3>
+        <dl><div><dt>Esperado</dt><dd>Recusar o valor 0,001 e manter os saldos</dd></div><div><dt>Obtido</dt><dd>Transferência aceita. O saldo interno ficou em 999.999, mas a tela arredonda para R$ 1.000,00.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-01">
+      <img src="../assets/bug-01.webp" width="810" height="620" loading="lazy" alt="Página inicial da conta A com saldo de R$ 1.000,00 depois da transferência.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-01, severidade crítica</p>
+        <h3>Sair da conta devolve o dinheiro já transferido</h3>
+        <dl><div><dt>Esperado</dt><dd>Conta A com R$ 950 depois de sair e entrar de novo</dd></div><div><dt>Obtido</dt><dd>Conta A com R$ 1.000, e a conta B continua com os R$ 50 recebidos.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-03">
+      <img src="../assets/bug-03.webp" width="810" height="620" loading="lazy" alt="Mensagem de sucesso em uma transferência enviada depois do logout.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-03, severidade crítica</p>
+        <h3>Dá para transferir depois do logout</h3>
+        <dl><div><dt>Esperado</dt><dd>Envio bloqueado e saldos intactos</dd></div><div><dt>Obtido</dt><dd>A aba que ficou aberta transferiu R$ 50, mesmo com a sessão encerrada em outra aba.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-08">
+      <img src="../assets/bug-08.webp" width="810" height="620" loading="lazy" alt="Extrato vazio com saldo disponível de R$ 0,00.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-08, severidade alta</p>
+        <h3>Senha errada em uma aba derruba outra conta</h3>
+        <dl><div><dt>Esperado</dt><dd>Extrato da conta C com “Abertura de conta” e R$ 1.000</dd></div><div><dt>Obtido</dt><dd>Extrato vazio com saldo de R$ 0,00. O dinheiro continuava salvo, mas a tela dizia que não.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-04">
+      <img src="../assets/bug-04.webp" width="810" height="620" loading="lazy" alt="Mensagem A conta 234-4 foi criada com sucesso.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-04, severidade crítica</p>
+        <h3>Repetir um e-mail apaga a conta que já existia</h3>
+        <dl><div><dt>Esperado</dt><dd>Cadastro recusado e conta mantida com o número 207-7</dd></div><div><dt>Obtido</dt><dd>“A conta 234-4 foi criada com sucesso”. O número original deixou de existir.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-06">
+      <div class="sem-tela"><p>A tela não mostra este bug. O teste procura a senha em tudo o que o navegador guardou.</p></div>
+      <div class="ficha-texto">
+        <p class="sev">BUG-06, severidade alta</p>
+        <h3>A senha fica legível no navegador</h3>
+        <dl><div><dt>Esperado</dt><dd>Senha ausente de todos os valores do localStorage</dd></div><div><dt>Obtido</dt><dd>Senha em texto puro na chave da conta de teste.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-07">
+      <img src="../assets/bug-07.webp" width="810" height="620" loading="lazy" alt="Mensagem A conta 414-3 foi criada com sucesso.">
+      <div class="ficha-texto">
+        <p class="sev">BUG-07, severidade alta</p>
+        <h3>Senha de 1 caractere é aceita</h3>
+        <dl><div><dt>Esperado</dt><dd>Cadastro recusado e nenhuma conta criada</dd></div><div><dt>Obtido</dt><dd>“A conta 414-3 foi criada com sucesso”. Os requisitos não definem um mínimo, então registrei como falha de segurança.</dd></div></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="rota" aria-labelledby="rota-titulo">
+  <h2 id="rota-titulo">Como duas abas criaram R$ 50</h2>
+  <p class="rota-intro">O BUG-01 só aparece quando a mesma conta está aberta em duas abas. Quem testa uma tela por vez não vê.</p>
+  <div class="passos">
+  <ol>
+    <li><h3>Aba 1 entra na conta A</h3><p>A página inicial fica aberta com o saldo da hora.</p><dl><div><dt>Conta A</dt><dd>R$ 1.000</dd></div><div><dt>Conta B</dt><dd>R$ 1.000</dd></div><div class="soma"><dt>Soma</dt><dd>R$ 2.000</dd></div></dl></li>
+    <li><h3>Aba 2 transfere R$ 50</h3><p>O dinheiro vai de A para B, como deveria.</p><dl><div><dt>Conta A</dt><dd>R$ 950</dd></div><div><dt>Conta B</dt><dd>R$ 1.050</dd></div><div class="soma"><dt>Soma</dt><dd>R$ 2.000</dd></div></dl></li>
+    <li class="risco"><h3>Aba 1 sai da conta</h3><p>Ao sair, ela grava de volta o saldo antigo.</p><dl><div><dt>Conta A</dt><dd>R$ 1.000</dd></div><div><dt>Conta B</dt><dd>R$ 1.050</dd></div><div class="soma"><dt>Soma</dt><dd>R$ 2.050</dd></div></dl></li>
+  </ol>
+  <div class="traco" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="codigo" aria-labelledby="codigo-titulo">
+  <div class="codigo-texto">
+    <h2 id="codigo-titulo">O erro já conta qual é o bug</h2>
+    <p>O teste do BUG-02 confere a mensagem e os saldos. As duas verificações rodam mesmo quando a primeira falha, então o relatório mostra o problema inteiro.</p>
+  </div>
+  <figure>
+    <figcaption>Trecho de transferencia.spec.ts</figcaption>
+    <pre tabindex="0"><code>await expect
+  .soft(transferPage.modal.mensagem, 'BUG-02: transferência sem conta deveria ser recusada')
+  .toHaveText(MENSAGENS.contaInvalida);
+await expect.soft
+  .poll(lerSaldos, {
+    message: 'BUG-02: nenhum saldo deveria mudar em uma transferência sem conta',
+  })
+  .toEqual(saldosIniciais);</code></pre>
+  </figure>
+  <figure class="saida">
+    <figcaption>O que o Playwright respondeu</figcaption>
+    <pre tabindex="0"><code>BUG-02: transferência sem conta deveria ser recusada
+Expected: "Conta inválida ou inexistente"
+Received: "Transferencia realizada com sucesso"
+
+BUG-02: nenhum saldo deveria mudar em uma transferência sem conta
+<del>-  "A": 1000,</del>
+<ins>+  "A": 990,</ins>
+   "B": 1000,</code></pre>
+  </figure>
+</section>
+
+<section class="decisoes" aria-labelledby="decisoes-titulo">
+  <h2 id="decisoes-titulo">Decisões que deixam a falha confiável</h2>
+  <dl>
+    <div><dt>Nenhuma repetição automática</dt><dd>As falhas são determinísticas. Repetir o teste só esconderia instabilidade.</dd></div>
+    <div><dt>Um navegador limpo por teste</dt><dd>Nenhum teste herda conta, sessão ou saldo de outro. Os 10 podem rodar em qualquer ordem.</dd></div>
+    <div><dt>Contas de destino sem ambiguidade</dt><dd>O BugBank procura contas por trecho. Se o número gerado pudesse levar a outra conta, o teste falharia pelo motivo errado. A suíte descarta esse número e gera outro.</dd></div>
+  </dl>
+</section>
+
+<section class="limites" aria-labelledby="limites-titulo">
+  <h2 id="limites-titulo">O que esta suíte ainda não prova</h2>
+  <ul>
+    <li><strong>Ela nunca foi vista passando.</strong> Não existe uma versão corrigida do BugBank para confirmar isso.</li>
+    <li><strong>Ela depende do site público.</strong> Uma queda de rede pode causar falha. Quando a mensagem não começa com o código do bug, o problema está no teste ou no ambiente.</li>
+    <li><strong>Ela roda só em Chromium.</strong> Firefox e WebKit ainda não foram cobertos.</li>
+  </ul>
+</section>
+
+<section class="saida-projeto">
+  <a class="botao" href="../index.html#projetos">Voltar aos projetos</a>
+  <a class="botao vazado" href="../index.html#contato">Falar comigo</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p>Jefferson Borges, Quality Engineer</p>
+  <p>O BugBank é um projeto de terceiros, usado aqui como aplicação de teste.</p>
+</footer>
+</body>
+</html>
