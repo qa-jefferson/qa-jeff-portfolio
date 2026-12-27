@@ -1,4 +1,4 @@
-// Mostra um bug por vez. Sem JavaScript, os 10 aparecem em sequência.
+// Mostra uma ficha por vez. Sem JavaScript, todas aparecem em sequência.
 const formulario = document.querySelector('.pontos');
 const fichas = [...document.querySelectorAll('.fichas article')];
 

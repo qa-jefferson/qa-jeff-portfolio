@@ -299,6 +299,24 @@ GET /booking/939513845
   </article>
   <article class="projeto">
     <figure class="projeto-tela projeto-codigo">
+      <pre tabindex="0"><code><b>                 PUT PATCH DELETE</b>
+sem credencial   403  403   403
+token inventado  403  403   403
+senha errada     403  403   403
+header errado    403  403   403
+token válido     <b>200  200   201</b>
+usuário e senha  <b>200  200   201</b></code></pre>
+      <figcaption>Cada combinação é um teste. Quando a API recusa, ele confere se nada mudou</figcaption>
+    </figure>
+    <div class="projeto-texto">
+      <h3>Restful Booker em TypeScript</h3>
+      <p>Uma suíte enxuta para a mesma API: fluxo da reserva, contrato das respostas e autorização. São 30 testes. Para saber se eles pegam erro, coloquei seis defeitos na API, e a suíte acusou todos.</p>
+      <p class="feito-com">Playwright · TypeScript · Zod</p>
+      <a class="botao escuro" href="projetos/restful-booker-playwright.html" aria-label="Ver projeto Restful Booker em TypeScript">Ver projeto</a>
+    </div>
+  </article>
+  <article class="projeto">
+    <figure class="projeto-tela projeto-codigo">
       <pre tabindex="0"><code>- <b>setAirplaneMode</b>: enabled
 - <b>runFlow</b>: nova-vistoria.yaml
 - <b>killApp</b>

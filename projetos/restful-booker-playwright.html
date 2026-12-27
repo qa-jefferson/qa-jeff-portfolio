@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restful Booker em TypeScript, projeto de Jefferson Borges</title>
+<meta name="description" content="Testes de API com Playwright, TypeScript e Zod: fluxo, contrato e autorização, postos à prova com 6 defeitos.">
+<meta property="og:title" content="Restful Booker em TypeScript, projeto de Jefferson Borges">
+<meta property="og:description" content="Testes de API com Playwright, TypeScript e Zod: fluxo, contrato e autorização, postos à prova com 6 defeitos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://qa-jefferson.github.io/qa-jeff-portfolio/projetos/restful-booker-playwright.html">
+<meta property="og:image" content="https://qa-jefferson.github.io/qa-jeff-portfolio/assets/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jefferson Borges, Quality Engineer. Qualidade é construída. Não apenas testada.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2A2C">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="bugbank.css">
+<script src="bugbank.js" defer></script>
+<script src="../script.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="../index.html" aria-label="Jefferson Borges, início">
+    <svg aria-hidden="true" viewBox="-4.4 -142.8 209.4 182.8"><path d="M-4.4 40V18.4H8.76Q14.4 18.4 14.4 12.4V-99.2H39.6V17.6Q39.6 27.8 33.6 33.9Q27.6 40 17.6 40ZM27-110.8Q20.2-110.8 15.5-115.2Q10.8-119.6 10.8-126.8Q10.8-134 15.5-138.4Q20.2-142.8 27-142.8Q34-142.8 38.6-138.4Q43.2-134 43.2-126.8Q43.2-119.6 38.6-115.2Q34-110.8 27-110.8ZM118.2 2.8Q104.8 2.8 97.6-1.8Q90.4-6.4 87-12H83.4V0H58.6V-140H83.8V-87.8H87.4Q89.6-91.4 93.3-94.6Q97-97.8 103.1-99.9Q109.2-102 118.2-102Q130.2-102 140.4-96.1Q150.6-90.2 156.8-78.8Q163-67.4 163-51.2V-48Q163-31.8 156.8-20.4Q150.6-9 140.4-3.1Q130.2 2.8 118.2 2.8ZM110.6-19.2Q122.2-19.2 130-26.7Q137.8-34.2 137.8-48.6V-50.6Q137.8-65 130.1-72.5Q122.4-80 110.6-80Q99-80 91.2-72.5Q83.4-65 83.4-50.6V-48.6Q83.4-34.2 91.2-26.7Q99-19.2 110.6-19.2Z" fill="currentColor"/><circle cx="188" cy="-17" r="17" fill="#FF7A1A"/></svg>
+  </a>
+  <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="../index.html">Início</a>
+    <a href="../index.html#sobre">Sobre mim</a>
+    <a href="../index.html#experiencia">Experiência</a>
+    <a href="../index.html#tecnologias">Tecnologias</a>
+    <a href="../index.html#projetos" aria-current="true">Projetos</a>
+    <a href="../index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="caso">
+  <p class="projeto-nome">Restful Booker em TypeScript</p>
+  <h1 class="titulo-longo">Os 30 testes passam. Com defeito na API, eles acusam.</h1>
+  <div class="caso-corpo">
+    <p>Esta é uma suíte enxuta para a <a href="https://restful-booker.herokuapp.com/">Restful Booker</a>, uma API de reservas de hotel. Ela cobre o fluxo da reserva, o contrato das respostas e quem pode alterar o quê. Para saber se os testes pegam erro de verdade, a suíte rodou contra uma API com defeitos colocados de propósito.</p>
+    <p class="nota">Playwright · TypeScript · Zod · GitHub Actions</p>
+    <p class="nota">Execução de 27 de dezembro de 2026, com o mesmo resultado no site público e em uma cópia local no Docker.</p>
+    <p class="nota">Os valores limite e os 11 bugs da mesma API estão no <a href="restful-booker.html">projeto em Java</a>.</p>
+    <a class="botao escuro ver-codigo" href="https://github.com/qa-jefferson/restful-booker-playwright" target="_blank" rel="noopener"><img src="../assets/icones/github.svg" width="24" height="24" alt="">Ver o código no GitHub</a>
+  </div>
+  <dl class="placar">
+    <div><dt>testes</dt><dd>30</dd></div>
+    <div><dt>defeitos acusados</dt><dd>6 de 6</dd></div>
+  </dl>
+</section>
+
+<section class="mapa" id="mapa">
+  <div class="mapa-guia">
+    <h2>6 defeitos e 1 correção</h2>
+    <p><a href="https://github.com/qa-jefferson/restful-booker-playwright/tree/main/defeitos" target="_blank" rel="noopener">Um programa</a> fica entre os testes e a API local e muda uma coisa por vez. Escolha um ponto para ver a mudança. Quanto maior o ponto, mais testes acusaram.</p>
+    <form class="pontos" aria-label="Mudanças por área" hidden>
+      <fieldset>
+        <legend>Dados da resposta</legend>
+        <label style="--d: 48px"><input type="radio" name="bug" value="campo-a-mais"><i></i><span>Campo a mais</span></label>
+        <label style="--d: 48px"><input type="radio" name="bug" value="preco-em-texto"><i></i><span>Preço em texto</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Permissões</legend>
+        <label style="--d: 42px"><input type="radio" name="bug" value="recusa-falsa" checked><i></i><span>Recusa falsa</span></label>
+        <label style="--d: 21px"><input type="radio" name="bug" value="sem-credencial"><i></i><span>Sem credencial</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Alteração e exclusão</legend>
+        <label style="--d: 24px"><input type="radio" name="bug" value="nao-apaga"><i></i><span>Não apaga</span></label>
+        <label style="--d: 12px"><input type="radio" name="bug" value="muda-outro"><i></i><span>Muda outro</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>Bug conhecido</legend>
+        <label style="--d: 12px"><input type="radio" name="bug" value="bug-corrigido"><i></i><span>Correção</span></label>
+      </fieldset>
+    </form>
+  </div>
+
+  <div class="fichas" aria-live="polite">
+    <article id="campo-a-mais">
+      <pre class="troca" tabindex="0"><code>GET /booking/54
+{ "firstname": "Ana",
+  <b>"interno": 1</b>, ... }</code></pre>
+      <div class="ficha-texto">
+        <p class="sev">16 testes acusaram</p>
+        <h3>A resposta traz um campo que ninguém pediu</h3>
+        <dl><div><dt>Mudança</dt><dd>A consulta devolve um dado interno junto com a reserva.</dd></div><div><dt>Quem viu</dt><dd>O contrato não aceita campo desconhecido, e a comparação da reserva inteira também falha.</dd></div></dl>
+      </div>
+    </article>
+    <article id="preco-em-texto">
+      <pre class="troca" tabindex="0"><code>GET /booking/54
+{ "firstname": "Ana",
+  <b>"totalprice": "450"</b>, ... }</code></pre>
+      <div class="ficha-texto">
+        <p class="sev">16 testes acusaram</p>
+        <h3>O preço muda de número para texto</h3>
+        <dl><div><dt>Mudança</dt><dd>O valor é o mesmo, mas agora vem entre aspas.</dd></div><div><dt>Quem viu</dt><dd>O Zod aponta o campo: esperava número e recebeu texto.</dd></div></dl>
+      </div>
+    </article>
+    <article id="recusa-falsa">
+      <pre class="troca" tabindex="0"><code>PATCH /booking/54
+<b>403 Forbidden</b>
+
+GET /booking/54
+{ <b>"firstname": "Outra"</b>, ... }</code></pre>
+      <div class="ficha-texto">
+        <p class="sev">12 testes acusaram</p>
+        <h3>A API nega o acesso, mas altera</h3>
+        <dl><div><dt>Mudança</dt><dd>A resposta é 403, e a mudança é gravada mesmo assim.</dd></div><div><dt>Quem viu</dt><dd>Depois de cada recusa, o teste consulta a reserva e vê que ela mudou.</dd></div></dl>
+      </div>
+    </article>
+    <article id="sem-credencial">
+      <pre class="troca" tabindex="0"><code>PUT /booking/54
+(sem token e sem senha)
+
+<b>200 OK</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">3 testes acusaram</p>
+        <h3>Qualquer pessoa altera uma reserva</h3>
+        <dl><div><dt>Mudança</dt><dd>A API deixa de exigir credencial para alterar e excluir.</dd></div><div><dt>Quem viu</dt><dd>Falham exatamente os três testes sem credencial: PUT, PATCH e DELETE.</dd></div></dl>
+      </div>
+    </article>
+    <article id="nao-apaga">
+      <pre class="troca" tabindex="0"><code>DELETE /booking/54
+<b>201 Created</b>
+
+GET /booking/54
+<b>200 OK</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">4 testes acusaram</p>
+        <h3>A API diz que excluiu, mas não excluiu</h3>
+        <dl><div><dt>Mudança</dt><dd>Com qualquer credencial, a exclusão responde sucesso e a reserva continua lá.</dd></div><div><dt>Quem viu</dt><dd>O fluxo consulta a reserva depois de cancelar. Os testes de credencial inválida também falham, porque esperavam 403.</dd></div></dl>
+      </div>
+    </article>
+    <article id="muda-outro">
+      <pre class="troca" tabindex="0"><code>PATCH /booking/54
+{ "bookingdates": ... }
+
+GET /booking/54
+{ <b>"depositpaid": false</b>, ... }</code></pre>
+      <div class="ficha-texto">
+        <p class="sev">1 teste acusou</p>
+        <h3>Mudar a data mexe no pagamento</h3>
+        <dl><div><dt>Mudança</dt><dd>Alterar o período também inverte o campo que diz se o depósito foi pago.</dd></div><div><dt>Quem viu</dt><dd>O fluxo compara a reserva inteira, e não só o campo que alterou.</dd></div></dl>
+      </div>
+    </article>
+    <article id="bug-corrigido">
+      <pre class="troca" tabindex="0"><code>POST /booking
+{ "totalprice": "abc" }
+
+<b>400 Bad Request</b></code></pre>
+      <div class="ficha-texto">
+        <p class="sev">1 teste acusou</p>
+        <h3>O bug conhecido é corrigido</h3>
+        <dl><div><dt>Mudança</dt><dd>Hoje a API aceita preço em texto. Aqui ela passa a recusar, como deveria.</dd></div><div><dt>Quem viu</dt><dd>O teste avisa que passou quando era esperado falhar. É a hora de tirar a marcação de bug.</dd></div></dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="rota" aria-labelledby="rota-titulo">
+  <h2 id="rota-titulo">O teste que não avisaria ninguém</h2>
+  <p class="rota-intro">Um teste de bug conhecido falha de propósito, e o Playwright conta essa falha como esperada. O perigo é que ele aceita qualquer falha, até a errada. Foi o que aconteceu na primeira versão.</p>
+  <div class="passos">
+  <ol>
+    <li><h3>O bug existe</h3><p>A API aceita "abc" como preço. O teste falha, como esperado.</p><dl><div><dt>API</dt><dd>200</dd></div><div><dt>Pipeline</dt><dd>verde</dd></div></dl></li>
+    <li><h3>A API é corrigida</h3><p>Ela recusa o preço, e a resposta deixa de ser JSON.</p><dl><div><dt>API</dt><dd>400</dd></div></dl></li>
+    <li class="risco"><h3>Nada muda no pipeline</h3><p>O teste quebra ao ler a resposta. Para o Playwright, falhou como esperado.</p><dl><div><dt>Primeira versão</dt><dd>verde</dd></div><div><dt>Versão atual</dt><dd>avisa</dd></div></dl></li>
+  </ol>
+  <div class="traco" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="codigo" aria-labelledby="codigo-titulo">
+  <div class="codigo-texto">
+    <h2 id="codigo-titulo">O contrato é escrito uma vez só</h2>
+    <p>O TypeScript confere o código, mas não a resposta que chega da API. O Zod confere a resposta de verdade, e o tipo usado nos testes sai do mesmo lugar. Assim, os dois não têm como divergir.</p>
+  </div>
+  <figure>
+    <figcaption>Trecho de booking.ts</figcaption>
+    <pre tabindex="0"><code>export const ReservaSchema = z.strictObject({
+  firstname: z.string(),
+  lastname: z.string(),
+  totalprice: z.int(),
+  depositpaid: z.boolean(),
+  bookingdates: z.strictObject({
+    checkin: z.iso.date(),
+    checkout: z.iso.date(),
+  }),
+  additionalneeds: z.string().optional(),
+});
+
+export type Reserva = z.infer&lt;typeof ReservaSchema&gt;;</code></pre>
+  </figure>
+  <figure class="saida">
+    <figcaption>O que o teste respondeu ao preço em texto</figcaption>
+    <pre tabindex="0"><code>/booking/170 não segue o contrato.
+✖ Invalid input: expected number, received string
+  → at totalprice</code></pre>
+  </figure>
+</section>
+
+<section class="decisoes" aria-labelledby="decisoes-titulo">
+  <h2 id="decisoes-titulo">Decisões para uma suíte pequena que se sustenta</h2>
+  <dl>
+    <div><dt>Cada teste recebe só o que pede</dt><dd>As fixtures preparam e limpam. Um teste que não precisa de login não faz login, e a reserva criada é apagada mesmo quando ele falha.</dd></div>
+    <div><dt>Campo novo também quebra</dt><dd>Um campo a mais pode ser um dado vazando. O custo é revisar o contrato quando a API crescer, e aqui vale a pena.</dd></div>
+    <div><dt>Nova tentativa só no site público</dt><dd>Ele reinicia sozinho, então cada teste tem uma segunda chance, e o relatório mostra quando ela foi usada. Na cópia local, falhou é falha.</dd></div>
+  </dl>
+</section>
+
+<section class="limites" aria-labelledby="limites-titulo">
+  <h2 id="limites-titulo">O que esta suíte ainda não prova</h2>
+  <ul>
+    <li><strong>Ela não testa um usuário contra outro.</strong> A API só tem um usuário, então não dá para conferir se alguém altera a reserva de outra pessoa.</li>
+    <li><strong>Ela não aprofunda os dados inválidos.</strong> Essa parte está no projeto em Java.</li>
+    <li><strong>Seis defeitos não são todos.</strong> Eles mostram que a suíte reage aos erros mais prováveis, não que ela pega qualquer erro.</li>
+  </ul>
+</section>
+
+<section class="saida-projeto">
+  <a class="botao" href="../index.html#projetos">Voltar aos projetos</a>
+  <a class="botao vazado" href="../index.html#contato">Falar comigo</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p>Jefferson Borges, Quality Engineer</p>
+  <p>A Restful Booker é um projeto de terceiros, usado aqui como aplicação de teste.</p>
+</footer>
+</body>
+</html>
